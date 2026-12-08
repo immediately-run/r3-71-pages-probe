@@ -34,11 +34,6 @@ sessions (cross-ref the `session-start-hook` skill — the mechanism that ensure
 **Status: proposed, unscheduled** (APP_ONBOARDING_SPEC is a proposal with no
 status doc). **Do NOT scaffold tests in this pass** — recorded as a gap/candidate.
 
-## SDK-version skew (record only)
-
-Pins `@immediately-run/sdk` at **`0.8.1`** (fleet spread: `0.2.8` / `0.8.1` /
-`0.11.0` / `^0.12.0`). Coordinated fleet bump is owed; do not bump here.
-
 ## CLAUDE.md / scaffold conformance (verified)
 
 Confirm at execution: `src/App.tsx` is the entry (CSS imported from it, not
